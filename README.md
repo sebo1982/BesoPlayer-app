@@ -2,11 +2,13 @@
 
 Lecteur IPTV pour téléphones Android et télés Android TV.
 
+**BesoPlayer a déménagé : les nouvelles versions sont publiées sur [github.com/sebo1982/BesoPlayer](https://github.com/sebo1982/BesoPlayer).** Cette page garde les versions jusqu'à la 1.0.19.
+
 ## Télécharger
 
-**[Télécharger BesoPlayer (dernière version)](https://github.com/sebo1982/BesoPlayer-app/releases/latest/download/BesoPlayer.apk)**
+**[Télécharger BesoPlayer (dernière version)](https://github.com/sebo1982/BesoPlayer/releases/latest/download/BesoPlayer.apk)**
 
-Ce lien donne toujours la dernière version. Les nouveautés de chaque version sont dans la page [Versions](https://github.com/sebo1982/BesoPlayer-app/releases).
+Ce lien donne toujours la dernière version. Les nouveautés de chaque version sont dans la page [Versions](https://github.com/sebo1982/BesoPlayer/releases).
 
 ## Installer sur un téléphone
 
@@ -18,7 +20,7 @@ Sur une télé Android TV, téléchargez le fichier avec une application de tél
 
 ## Mettre à jour
 
-Installez la nouvelle version par-dessus l'ancienne : vos comptes, favoris et réglages sont conservés.
+BesoPlayer se met à jour tout seul (Réglages, À propos). Une appli en 1.0.13 à 1.0.18 prend d'abord la 1.0.19 sur cette page, puis les versions suivantes sur la nouvelle. Vous pouvez aussi installer la nouvelle version par-dessus l'ancienne : vos comptes, favoris et réglages sont conservés.
 
 ## Compatibilité
 
